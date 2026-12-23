@@ -1,0 +1,21 @@
+{
+  "photos": [
+    {"name": "golden", "master": "golden", "ratio": "168:95", "width": 1900, "widths": [1000, 1900], "quality": 52},
+    {"name": "noon", "master": "noon-soft", "ratio": "168:95", "width": 1700, "widths": [1000, 1700], "quality": 40},
+    {"name": "dusk", "master": "dusk", "ratio": "168:95", "width": 1700, "widths": [1000, 1700], "quality": 48},
+    {"name": "night", "master": "night", "ratio": "168:95", "width": 1700, "widths": [1000, 1700], "quality": 48},
+    {"name": "front", "master": "front", "ratio": "168:95", "width": 1800, "widths": [1800], "alpha": true, "pad": 0, "quality": 50},
+    {"name": "golden-tall", "master": "golden-tall", "ratio": "109:146", "width": 840, "widths": [840], "quality": 46},
+    {"name": "noon-tall", "master": "noon-tall-soft", "ratio": "109:146", "width": 840, "widths": [840], "quality": 42},
+    {"name": "dusk-tall", "master": "dusk-tall", "ratio": "109:146", "width": 840, "widths": [840], "quality": 46},
+    {"name": "night-tall", "master": "night-tall", "ratio": "109:146", "width": 840, "widths": [840], "quality": 46},
+    {"name": "front-tall", "master": "front-tall", "ratio": "109:146", "width": 840, "widths": [840], "alpha": true, "pad": 0, "quality": 50},
+    {"name": "tour", "master": "tour", "ratio": "4:5", "width": 960, "widths": [560, 960], "quality": 44},
+    {"name": "orchard", "master": "orchard", "ratio": "16:9", "width": 1600, "widths": [800, 1600], "quality": 40},
+    {"name": "longroom", "master": "longroom", "ratio": "16:9", "width": 1700, "widths": [800, 1700], "quality": 48},
+    {"name": "barn", "master": "barn", "ratio": "16:9", "width": 1700, "widths": [800, 1700], "quality": 48},
+    {"name": "above", "master": "above", "ratio": "9:16", "width": 820, "widths": [430, 820], "quality": 40},
+    {"name": "rain", "master": "rain", "ratio": "16:9", "width": 1700, "widths": [800, 1700], "quality": 48},
+    {"name": "lamps", "master": "lamps", "ratio": "16:9", "width": 1700, "widths": [800, 1700], "quality": 48}
+  ]
+}

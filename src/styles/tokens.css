@@ -1,0 +1,79 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* The day, from noon to night: each part of the page stands in one of these */
+  --noon: #f5f3ec;
+  --linen: #efe8d9;
+  --gold: #e9b872;
+  --dusk: #263459;
+  --night: #101b33;
+  --bark: #2a1b0f; /* ink on the pale grounds and on gold */
+  --chalk: #f5f3ec; /* ink on dusk and night */
+
+  /* Page */
+  --paper: var(--noon);
+  --raised: #fffdf8;
+  --ink: var(--bark);
+  --soft: #4a3a2b; /* reading text */
+  --muted: #6b5a48; /* small text: 4.5:1 or more on --paper and --linen */
+  --line: #d9cfbc;
+  --dark: var(--night);
+  --on-dark: var(--chalk);
+  --on-dark-muted: #b9c0d2;
+  --danger: #a3231a;
+
+  --accent: #a94f1c;
+  --on-accent: #ffffff;
+  --accent-ink: #a94f1c;
+  --accent-light: #e9b872;
+
+  /* Type */
+  --font-display: 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+  --font-text: 'Libre Caslon Text', Georgia, serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 4.2vw, 4.25rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #8c7d6a; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--gold);
+  --bk-head-ink: var(--bark);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--linen);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: #cfc2a9;
+  --bk-veil: rgb(16 27 51 / 0.62);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.012em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 400;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+
+/* The Live Demo's floating bar needs a strip of the first screen; a real site has no such bar. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
