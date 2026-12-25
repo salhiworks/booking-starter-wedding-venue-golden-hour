@@ -397,3 +397,29 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing:
 .sheet .pick__price { font-weight: 400; }
 .sheet .pick-group__title { font-style: italic; }
 @media (max-width: 47.99rem) { .sheet .step-title { font-size: 2rem; } .sheet .pick__name { font-size: 1.5rem; } }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header .wordmark {
+    flex-shrink: 1000;
+    min-width: min-content;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+/* The header floats over the hero: when the name makes it taller, the page moves down by the same amount and the strip above the hero takes its color. */
+@media (max-width: 767.98px) {
+  .site-header {
+    position: sticky;
+    margin-bottom: -4.8625rem;
+  }
+
+  .site-header:is(.is-scrolled, .is-open) {
+    margin-bottom: -3.55rem;
+  }
+
+  #root:has(.hero) {
+    background: linear-gradient(var(--g) 8rem, transparent 0);
+  }
+}
